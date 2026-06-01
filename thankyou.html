@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You! - Coffee Clock</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #121212; /* Deep Black background */
+      color: #e0e0e0; /* Light gray text for readability */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* Card Container */
+    .thank-you-card {
+      background-color: #1a1a1a; /* Dark gray/black card */
+      border: 1px solid #daa520; /* Goldenrod border line */
+      padding: 45px 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(218, 165, 32, 0.1);
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Floating Coffee Emoji styling */
+    .icon {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      display: inline-block;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* Typography */
+    h1 {
+      color: #daa520; /* Goldenrod heading */
+      font-size: 2.3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: #b3b3b3;
+      line-height: 1.6;
+      margin-bottom: 35px;
+    }
+
+    /* Goldenrod Button */
+    .btn-home {
+      display: inline-block;
+      text-decoration: none;
+      background-color: #daa520; /* Goldenrod background */
+      color: #121212; /* Black text for high contrast */
+      padding: 14px 35px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+    }
+
+    /* Button Hover Effect */
+    .btn-home:hover {
+      background-color: #f4c430; /* Lighter gold on hover */
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(218, 165, 32, 0.5);
+    }
+
+    .btn-home:active {
+      transform: translateY(0);
+    }
+
+    /* Simple floating animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="thank-you-card">
+    <div class="icon">☕</div>
+    <h1>Thank You!</h1>
+    <p>We have successfully received your order at <strong>Coffee Clock</strong>. Please wait for our text or call for your order confirmation.</p>
+    
+    <a href="index.html" class="btn-home">Back to Home</a>
+  </div>
+
+</body>
+</html>
